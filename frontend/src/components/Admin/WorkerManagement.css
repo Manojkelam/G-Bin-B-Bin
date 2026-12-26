@@ -1,0 +1,514 @@
+.wm {
+  color: #173e29;
+  min-width: 0;
+}
+
+.wm,
+.wm * {
+  box-sizing: border-box;
+}
+
+.wm-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.wm-heading small {
+  color: #188752;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.wm-heading h2 {
+  font-size: 28px;
+  margin: 8px 0;
+}
+
+.wm p {
+  color: #718478;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 6px 0;
+}
+
+/* =====================================
+   STATISTICS
+===================================== */
+
+.wm-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.wm-stats article {
+  background: #f3faf5;
+  border: 1px solid #dcebe0;
+  border-radius: 15px;
+  padding: 22px;
+}
+
+.wm-stats span {
+  display: block;
+  color: #708478;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.wm-stats strong {
+  color: #188752;
+  font-size: 32px;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.wm button {
+  padding: 12px 18px;
+  background: #188752;
+  color: white;
+  border: 0;
+  border-radius: 9px;
+  font-weight: 700;
+  font-size: 12px;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.wm button:hover:not(:disabled) {
+  background: #126d40;
+}
+
+.wm button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.wm button:focus-visible {
+  outline: 3px solid #18875255;
+  outline-offset: 3px;
+}
+
+/* =====================================
+   NAVIGATION
+===================================== */
+
+.wm-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+  padding: 10px;
+  background: #f1f6f2;
+  border-radius: 12px;
+}
+
+.wm-tabs button {
+  color: #54705e;
+  background: transparent;
+}
+
+.wm-tabs button:hover:not(:disabled) {
+  color: #188752;
+  background: #e4f2e8;
+}
+
+.wm-tabs button.active {
+  background: #188752;
+  color: white;
+}
+
+/* =====================================
+   PANELS
+===================================== */
+
+.wm-panel {
+  background: white;
+  border: 1px solid #dfe9e2;
+  border-radius: 15px;
+  padding: 22px;
+  margin-bottom: 20px;
+  min-width: 0;
+}
+
+.wm-panel h3 {
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.wm-register-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.wm-register-heading small {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  color: #188752;
+}
+
+.wm-register-heading h3 {
+  margin: 8px 0;
+  font-size: 22px;
+}
+
+.wm-secure-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 12px;
+  border-radius: 30px;
+  background: #eaf6ee;
+  border: 1px solid #d5eadb;
+  color: #188752;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.wm-info {
+  background: #f0f8f3;
+  border: 1px solid #dcebe1;
+  border-left: 3px solid #188752;
+  padding: 14px 16px;
+  border-radius: 8px;
+  color: #52715d;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* =====================================
+   FORMS
+===================================== */
+
+.wm-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 20px 0 28px;
+}
+
+.wm label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #365340;
+}
+
+.wm input:not([type="checkbox"]),
+.wm select {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #dce8df;
+  border-radius: 9px;
+  background: #fcfefd;
+  color: #173e29;
+  font: inherit;
+  min-height: 44px;
+}
+
+.wm input::placeholder {
+  color: #8a9c90;
+  font-weight: 400;
+}
+
+.wm input:focus,
+.wm select:focus {
+  outline: 2px solid #18875233;
+  border-color: #188752;
+}
+
+.wm input:disabled,
+.wm select:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.wm-form > button {
+  grid-column: 1 / -1;
+  min-height: 46px;
+}
+
+.wm-full {
+  grid-column: 1 / -1;
+}
+
+.wm-field-help {
+  color: #718478;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* =====================================
+   PASSWORD FIELD
+===================================== */
+
+.wm-password {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.wm-password input {
+  padding-right: 76px !important;
+}
+
+.wm button.wm-password-toggle {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 8px 12px;
+  background: #eaf5ed;
+  color: #188752;
+  font-size: 11px;
+  border-radius: 6px;
+}
+
+.wm button.wm-password-toggle:hover:not(:disabled) {
+  background: #dceee2;
+}
+
+/* =====================================
+   WORKER LIST
+===================================== */
+
+.wm-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid #e4ece6;
+}
+
+.wm-section-heading h3 {
+  margin: 0;
+}
+
+.wm-section-heading span {
+  color: #718478;
+  font-size: 12px;
+}
+
+.wm-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.wm-list article {
+  padding: 20px;
+  border: 1px solid #dfe9e2;
+  border-radius: 12px;
+  background: #f9fcfa;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.wm-list article small {
+  color: #188752;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.wm-list article h3 {
+  margin: 10px 0;
+}
+
+.wm-list article label {
+  margin-top: 12px;
+}
+
+.wm-worker-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* =====================================
+   STATUS LABELS
+===================================== */
+
+.wm-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #edf1ee;
+  color: #64776a;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.wm-status-active,
+.wm-status-properly_segregated {
+  background: #e1f4e7;
+  color: #188752;
+}
+
+.wm-status-inactive,
+.wm-status-mixed_waste {
+  background: #fdecea;
+  color: #b44338;
+}
+
+.wm-status-on_leave,
+.wm-status-partially_segregated {
+  background: #fff3dc;
+  color: #9b6b17;
+}
+
+.wm-status-not_assessed {
+  background: #edf1ee;
+  color: #64776a;
+}
+
+/* =====================================
+   SAFETY CHECKLIST
+===================================== */
+
+.wm-checks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.wm-checks label:has(input[type="checkbox"]) {
+  flex-direction: row;
+  align-items: center;
+}
+
+.wm-checks input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #188752;
+  cursor: pointer;
+}
+
+.wm-checks input[type="checkbox"]:disabled {
+  cursor: not-allowed;
+}
+
+.wm button.wm-danger {
+  background: #fff0ee;
+  color: #b44338;
+  margin-top: 12px;
+}
+
+.wm button.wm-danger:hover:not(:disabled) {
+  background: #fbded9;
+}
+
+/* =====================================
+   TABLES
+===================================== */
+
+.wm .gb-admin-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+.wm .gb-admin-table {
+  width: 100%;
+}
+
+.wm .gb-admin-table th {
+  white-space: nowrap;
+}
+
+.wm .gb-admin-table td {
+  vertical-align: middle;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 900px) {
+  .wm-stats,
+  .wm-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .wm-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .wm-heading h2 {
+    font-size: 24px;
+  }
+
+  .wm-register-heading {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .wm-register-heading h3 {
+    font-size: 19px;
+  }
+
+  .wm-form,
+  .wm-list {
+    grid-template-columns: 1fr;
+  }
+
+  .wm-panel {
+    padding: 15px;
+  }
+
+  .wm-stats {
+    gap: 10px;
+  }
+
+  .wm-stats article {
+    padding: 15px;
+  }
+
+  .wm-stats strong {
+    font-size: 25px;
+  }
+
+  .wm-tabs {
+    padding: 8px;
+    gap: 6px;
+  }
+
+  .wm-tabs button {
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+
+  .wm-list article {
+    padding: 16px;
+  }
+
+  .wm-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+}
